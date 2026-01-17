@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的网站</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial;
+      background: #f6f7fb;
+      color: #333;
+    }
+    header {
+      background: #4f46e5;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 12px;
+      padding: 24px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+      margin-bottom: 24px;
+    }
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #777;
+      font-size: 14px;
+    }
+    button {
+      background: #4f46e5;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+    button:hover {
+      background: #4338ca;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>欢迎来到我的网站</h1>
+  <p>这是一个所有人都可以访问的公开网站</p>
+  <button onclick="alert('感谢你的访问！')">立即开始</button>
+</header>
+
+<section>
+  <div class="card">
+    <h2>关于我</h2>
+    <p>你可以在这里介绍你自己、你的项目或你的公司。</p>
+  </div>
+
+  <div class="card">
+    <h2>我能做什么</h2>
+    <ul>
+      <li>网站展示</li>
+      <li>产品介绍</li>
+      <li>联系方式</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>联系方式</h2>
+    <p>Email：example@email.com</p>
+  </div>
+</section>
+
+<footer>
+  © 2026 我的名字 · All Rights Reserved
+</footer>
+
+</body>
+</html>
